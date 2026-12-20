@@ -1,6 +1,9 @@
 // ============================================================
-// Raycast 简体中文汉化 - 注入引擎 v5
+// Raycast 简体中文汉化 - 注入引擎 v5.2
 // 运行时把界面英文替换为简体中文（纯中文版）
+//
+// v5.2 性能优化：全量兜底扫描间隔 1.2s -> 2.5s，且窗口隐藏时跳过，
+//    降低后台 CPU 空转；实时性仍由 MutationObserver 保证，不受影响。
 //
 // v5 核心变更（解决「半英半中」翻译腔）：
 //   - 彻底移除「子串/逐词替换」兜底。旧版在整句未命中时会把句子里
@@ -205,10 +208,11 @@
       characterData: true,
     });
 
-    // 兜底：定时全量重扫
+    // 兜底：定时全量重扫（窗口隐藏时跳过，降低后台 CPU 空转）
     setInterval(() => {
+      if (document.hidden) return;
       if (document.body) translateTree(document.body);
-    }, 1200);
+    }, 2500);
 
     window.__RAYCAST_ZH_STATS__ = () => ({
       mapped: Object.keys(MAP).length,

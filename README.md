@@ -57,7 +57,7 @@ raycast-zh/
 ├── raycast-zh.sh           # 第 1 层：状态 / 卸载辅助脚本
 ├── dist/
 │   ├── zh-CN.mapping.js    # DOM 映射表（5522 条，build.py 生成）
-│   └── inject.js           # 运行时替换引擎（MutationObserver，v5.1）
+│   └── inject.js           # 运行时替换引擎（MutationObserver，v5.2 低开销）
 ├── build.py                # 映射表构建入口（合并全部词库）
 ├── build_*.py, r*.py       # DOM 映射词库（按轮次）
 ├── src_*.py                # 源码级补丁词库（install_native.sh 用）
