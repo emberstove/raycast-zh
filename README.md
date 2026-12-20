@@ -63,7 +63,6 @@ raycast-zh/
 ├── src_*.py                # 源码级补丁词库（install_native.sh 用）
 ├── store_zh.py             # 商店扩展描述译文（3863 条）
 ├── audit_ui.py             # 自主审计脚本
-├── tools/                  # 一次性工具：商店数据抓取 / 翻译 / 后处理
 ├── .gitignore              # 忽略运行时备份、原始数据、缓存
 └── README.md
 ```
