@@ -94,7 +94,7 @@ CORE = {
     "Application": "应用程序", "Command": "命令", "Settings": "设置", "Search": "搜索",
     "Clipboard": "剪贴板", "History": "历史记录", "Text": "文本", "Image": "图片",
     "Title": "标题", "Label": "标签", "Description": "描述", "Extension": "扩展",
-    "Model": "模型", "Chat": "聊天", "Note": "笔记", "Snippet": "片段",
+    "Model": "模型", "Chat": "聊天", "Note": "笔记", "Snippet": "文本片段",
     "Quicklink": "快速链接", "Desktop": "桌面", "Taskbar": "任务栏", "Menu": "菜单",
     "Bar": "栏", "Action": "操作", "Event": "事件", "Time": "时间", "Date": "日期",
     "Name": "名称", "Key": "按键", "Link": "链接", "Device": "设备", "Server": "服务器",

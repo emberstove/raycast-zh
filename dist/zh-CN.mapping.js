@@ -4946,7 +4946,7 @@ window.__RAYCAST_ZH_MAP__ = {
   "Sign In": "登录",
   "Sign Up": "注册",
   "Sinhala": "僧伽罗语",
-  "Snippet": "片段",
+  "Snippet": "文本片段",
   "Snooze…": "稍后提醒…",
   "Sort By": "排序方式",
   "Sort by": "排序方式",
