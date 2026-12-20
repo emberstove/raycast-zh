@@ -179,4 +179,8 @@ RAW_BACKEND_20 = {
     '{title:rU(e,o)?`今天`:rU(e,u)?`明天`:p.format(e)',
     '{macos:`Open System Setting`,windows:`Open Windows Setting`}':
     '{macos:`打开系统设置`,windows:`打开 Windows 设置`}',
+    # fallback-commands 分区动态标题：Use “{命令名}” with…  ->  将“{命令名}”用于…
+    # 命令名由变量注入，源码补丁的字符串级替换够不到，这里直接改模板的静态部分。
+    'title:e=>`Use \\u201C${e}\\u201D with\\u2026`':
+    'title:e=>`将\\u201C${e}\\u201D用于\\u2026`',
 }
