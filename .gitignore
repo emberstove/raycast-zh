@@ -1,0 +1,15 @@
+# 安装脚本运行时自动生成的备份（含 Raycast 原始 JS/HTML，体积大且非本包源码）
+/backup/
+
+# 商店扩展原始数据（仅一次性翻译工具使用，可从后端接口重新抓取）
+/store_all.json
+
+# 安装状态标记（运行时生成）
+/.native_applied
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# macOS 系统文件
+.DS_Store
