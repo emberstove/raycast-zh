@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# 第 23 轮源码级补丁：账户 / 订阅设置页（raycast-account-settings-view）
+# 第 23 轮源码级补丁：账户 / 订阅设置页 + 设置页动态下拉选项
 # 两类：
 #   SRC23 —— 静态 UI 字面量，进源码词表 + 注入映射表
 #   RAW_FRONTEND_23 —— 含 ${} 的动态模板，只能靠精确整段替换（注入引擎整段匹配够不到）
@@ -49,4 +49,8 @@ RAW_FRONTEND_23 = {
     # AI 订阅描述："Connect your ${dt} subscriptions, add API keys, custom providers, and local models."
     'description:`Connect your ${dt} subscriptions, add API keys, custom providers, and local models.`':
         'description:`连接你的 ${dt} 订阅，添加 API 密钥、自定义提供商和本地模型。`',
+    # "弹出到根搜索"超时下拉：[5,15,30,60,90,120,180].map 生成的 "After N seconds"
+    # 按钮上显示的 "After 90 seconds" 已被词库译成"90 秒后"，但下拉选项靠此模板动态渲染，需改模板
+    '.map(e=>({value:e,title:`After ${e} seconds`}))':
+        '.map(e=>({value:e,title:`${e} 秒后`}))',
 }
