@@ -116,8 +116,14 @@ try:
     from r21 import RAW_FRONTEND_21
 except Exception:
     RAW_FRONTEND_21 = {}
+try:
+    from r23 import RAW_FRONTEND_23, SRC23
+except Exception:
+    RAW_FRONTEND_23, SRC23 = {}, {}
+SRC_MAP.update(SRC23)
 RAW_FRONTEND = dict(RAW_FRONTEND)
 RAW_FRONTEND.update(RAW_FRONTEND_21)
+RAW_FRONTEND.update(RAW_FRONTEND_23)
 RAW_BACKEND = dict(RAW_BACKEND)
 RAW_BACKEND.update(RAW_BACKEND_20)
 try:

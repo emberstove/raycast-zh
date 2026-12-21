@@ -197,6 +197,14 @@ try:
 except ImportError:
     pass
 
+try:
+    from r23 import SRC23
+    # 第 23 轮：账户/订阅设置页静态文案
+    for k, v in SRC23.items():
+        merged[k] = v
+except ImportError:
+    pass
+
 # 统一术语：Widget / Widgets -> 小组件
 def _fix_widget(v):
     v = re.sub(r'\bWidgets\b', '小组件', v)
