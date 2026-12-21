@@ -53,4 +53,14 @@ RAW_FRONTEND_23 = {
     # 按钮上显示的 "After 90 seconds" 已被词库译成"90 秒后"，但下拉选项靠此模板动态渲染，需改模板
     '.map(e=>({value:e,title:`After ${e} seconds`}))':
         '.map(e=>({value:e,title:`${e} 秒后`}))',
+    # 卸载扩展确认框标题：动态扩展名保留英文，只翻静态框架
+    'title:`Uninstall "${e.title}" extension`':
+        'title:`卸载扩展“${e.title}”`',
+    'title:`Uninstall "${n}" extension`':
+        'title:`卸载扩展“${n}”`',
+    'title:`Uninstall "${d.title}" extension`':
+        'title:`卸载扩展“${d.title}”`',
+    # 卸载扩展确认框正文：保留 extension's/reinstall 语义，地道中文
+    "let t=`Would you like to keep the extension's settings and data in case you want to reinstall it later?`":
+        "let t=`是否保留该扩展的设置和数据，以便日后重新安装时继续使用？`",
 }
